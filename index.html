@@ -1,1 +1,228 @@
 
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GALAXY ATELIER - 世界にひとつだけのレジンアート作品">
+  <title>GALAXY ATELIER | Resin Art Gallery</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #08090d;
+      color: #f5f0e5;
+      font-family: Georgia, "Yu Mincho", serif;
+    }
+    header {
+      padding: 25px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #8c713d55;
+    }
+    .logo {
+      color: #d9bd7b;
+      letter-spacing: 4px;
+      font-size: 22px;
+    }
+    nav a {
+      color: #ddd2b9;
+      text-decoration: none;
+      margin-left: 22px;
+      font-size: 13px;
+    }
+    .hero {
+      min-height: 520px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 80px 20px;
+      background:
+        radial-gradient(ellipse at 50% 45%, #47345c66, transparent 55%),
+        linear-gradient(135deg, #10121d, #08090d 70%);
+    }
+    .hero p {
+      color: #d6b976;
+      letter-spacing: 5px;
+      font-size: 12px;
+    }
+    h1 {
+      font-size: clamp(38px, 7vw, 76px);
+      font-weight: normal;
+      letter-spacing: 7px;
+      margin: 20px 0;
+    }
+    .hero h2 {
+      font-size: 17px;
+      font-weight: normal;
+      color: #c9c1b2;
+      letter-spacing: 3px;
+    }
+    .gold-line {
+      width: 70px;
+      height: 1px;
+      background: #c5a45e;
+      margin: 30px auto;
+    }
+    .section {
+      padding: 75px 8%;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .section-title {
+      text-align: center;
+      color: #d9bd7b;
+      letter-spacing: 5px;
+      font-size: 25px;
+      font-weight: normal;
+    }
+    .subtitle {
+      text-align: center;
+      color: #918879;
+      font-size: 12px;
+      letter-spacing: 3px;
+      margin-bottom: 45px;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 25px;
+    }
+    .product {
+      background: #11131a;
+      border: 1px solid #9a7b4533;
+      padding-bottom: 22px;
+      transition: .3s;
+    }
+    .product:hover {
+      transform: translateY(-5px);
+      border-color: #c5a45e;
+    }
+    .art {
+      height: 230px;
+      display: grid;
+      place-items: center;
+      background: radial-gradient(circle, #493a65, #171522 55%, #090a10);
+      color: #e4ca8d;
+      font-size: 45px;
+    }
+    .product h3 {
+      font-weight: normal;
+      padding: 0 20px;
+      color: #e6d6b4;
+    }
+    .product p {
+      padding: 0 20px;
+      color: #a69d8e;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+    .price {
+      color: #d9bd7b !important;
+      font-size: 19px !important;
+    }
+    .about {
+      text-align: center;
+      line-height: 2.2;
+      color: #bdb5a7;
+      max-width: 650px;
+      margin: auto;
+    }
+    .contact {
+      text-align: center;
+      padding: 55px 20px;
+      background: #11131a;
+    }
+    .contact a {
+      display: inline-block;
+      border: 1px solid #c5a45e;
+      padding: 14px 35px;
+      color: #e0c68b;
+      text-decoration: none;
+      margin-top: 15px;
+    }
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #777064;
+      font-size: 11px;
+      letter-spacing: 2px;
+    }
+    @media(max-width:600px) {
+      header { flex-direction: column; gap: 18px; }
+      nav a { margin: 0 8px; }
+      .hero { min-height: 430px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">GALAXY ATELIER</div>
+    <nav>
+      <a href="#collection">COLLECTION</a>
+      <a href="#about">ABOUT</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <p>THE WORLD OF RESIN ART</p>
+      <h1>GALAXY ATELIER</h1>
+      <div class="gold-line"></div>
+      <h2>Unique Art. Unique Universe.</h2>
+      <p>世界にひとつだけの、小さな宇宙。</p>
+    </div>
+  </section>
+
+  <section class="section" id="collection">
+    <h2 class="section-title">COLLECTION</h2>
+    <p class="subtitle">作品コレクション</p>
+
+    <div class="products">
+      <article class="product">
+        <div class="art">✦</div>
+        <h3>深淵の銀河ドーム</h3>
+        <p>深い宇宙を閉じ込めた、世界にひとつだけの作品。</p>
+        <p class="price">¥7,800</p>
+      </article>
+
+      <article class="product">
+        <div class="art">◇</div>
+        <h3>Geode Collection</h3>
+        <p>鉱石の輝きをイメージしたレジンアート。</p>
+        <p>COMING SOON</p>
+      </article>
+
+      <article class="product">
+        <div class="art">✧</div>
+        <h3>Galaxy Collection</h3>
+        <p>銀河や星空をテーマにした作品シリーズ。</p>
+        <p>COMING SOON</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <h2 class="section-title">ABOUT</h2>
+    <p class="subtitle">GALAXY ATELIERについて</p>
+    <p class="about">
+      GALAXY ATELIERは、レジンを使って
+      世界にひとつだけのアート作品を制作するブランドです。<br>
+      色彩、輝き、透明感。<br>
+      小さな作品の中に、無限の宇宙を表現します。
+    </p>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="section-title">CONTACT</h2>
+    <p>作品についてのお問い合わせ・購入相談はこちら。</p>
+    <a href="https://line.me/" target="_blank" rel="noopener">お問い合わせ</a>
+  </section>
+
+  <footer>
+    © 2026 GALAXY ATELIER
+  </footer>
+</body>
+</html>
